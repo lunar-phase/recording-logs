@@ -1,0 +1,741 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-10-10 17-00-13.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2397280",
+  "eventId": "1709283",
+  "start": "00:10:08.216",
+  "end": "00:57:11.133",
+  "thumbnailTimestamp": "00:26:28.449",
+  "sets": [
+    {
+      "id": "108774439",
+      "displayName": "G - wf: low_ult (Low) vs PSA | Kikoho",
+      "start": "00:13:59.816",
+      "end": "00:26:07.933",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402351780002",
+              "handle": "Low",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "low_ult",
+                "smashgg": "180631"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Long Island"
+              },
+              "alias": "low_ult"
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "pciel"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202303262229000670000",
+              "handle": "Kikoho",
+              "prefix": "PSA",
+              "serviceIds": {
+                "twitter": "KikohoFGC",
+                "smashgg": "288009"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-CT",
+                "city": "Southington"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "redarc"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "wf",
+          "name": "Winners Finals",
+          "smashggId": "Winners Final"
+        },
+        "game": {
+          "id": "mbtl",
+          "name": "Melty Blood Type Lumina",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBTL",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Type Lumina"
+            },
+            "smashgg": {
+              "id": "36865"
+            },
+            "challonge": {
+              "id": "251352"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402349970000",
+              "handle": "Brainnn",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "Brainiclus"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108774439",
+            "phaseId": "2397280",
+            "phaseGroupId": "3455869"
+          },
+          "match": {
+            "id": "wf",
+            "name": "Winners Finals",
+            "smashggId": "Winners Final"
+          },
+          "shortIdentifier": "G",
+          "displayName": "G - wf: PSA | Kikoho vs low_ult",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "PSA | Kikoho",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "288009",
+                  "handle": "Kikoho",
+                  "prefix": "PSA",
+                  "pronouns": "He/Him",
+                  "serviceIds": {
+                    "twitter": "KikohoFGC"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-CT",
+                    "city": "Southington"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "low_ult",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "180631",
+                  "handle": "low_ult",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "low_ult"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Long Island"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "108774454",
+      "displayName": "N - ls: LP/WASD | ChrisBardow vs SeaBurn",
+      "start": "00:26:52.133",
+      "end": "00:33:49.333",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402351790001",
+              "handle": "ChrisBardow",
+              "prefix": "LP/WASD",
+              "serviceIds": {
+                "twitter": "ChrisBardow",
+                "smashgg": "1154263"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "akiha"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202210151951480020000",
+              "handle": "SeaBurn",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "354723",
+                "twitter": "SeaBurnFGC"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Hoboken"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "ciel"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ls",
+          "name": "Losers Semis",
+          "smashggId": "Losers Semi-Final"
+        },
+        "game": {
+          "id": "mbtl",
+          "name": "Melty Blood Type Lumina",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBTL",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Type Lumina"
+            },
+            "smashgg": {
+              "id": "36865"
+            },
+            "challonge": {
+              "id": "251352"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402349970000",
+              "handle": "Brainnn",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "Brainiclus"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108774454",
+            "phaseId": "2397280",
+            "phaseGroupId": "3455869"
+          },
+          "match": {
+            "id": "ls",
+            "name": "Losers Semis",
+            "smashggId": "Losers Semi-Final"
+          },
+          "shortIdentifier": "N",
+          "displayName": "N - ls: LP/WASD | ChrisBardow vs SeaBurn",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "LP/WASD | ChrisBardow",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1154263",
+                  "handle": "ChrisBardow",
+                  "prefix": "LP/WASD",
+                  "pronouns": "He/Him",
+                  "serviceIds": {
+                    "twitter": "ChrisBardow"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SeaBurn",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "354723",
+                  "handle": "SeaBurn",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "SeaBurnFGC"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NJ",
+                    "city": "Hoboken"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "108774455",
+      "displayName": "O - lf: low_ult (Low) vs SeaBurn",
+      "start": "00:34:37.249",
+      "end": "00:42:47.416",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402351780002",
+              "handle": "Low",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "low_ult",
+                "smashgg": "180631"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Long Island"
+              },
+              "alias": "low_ult"
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "pciel"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202210151951480020000",
+              "handle": "SeaBurn",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "354723",
+                "twitter": "SeaBurnFGC"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Hoboken"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "ciel"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lf",
+          "name": "Losers Finals",
+          "smashggId": "Losers Final"
+        },
+        "game": {
+          "id": "mbtl",
+          "name": "Melty Blood Type Lumina",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBTL",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Type Lumina"
+            },
+            "smashgg": {
+              "id": "36865"
+            },
+            "challonge": {
+              "id": "251352"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202210151951480020000",
+              "handle": "SeaBurn",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "354723",
+                "twitter": "SeaBurnFGC"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Hoboken"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350760000",
+              "handle": "Yokai Teio",
+              "prefix": "LP/BPM",
+              "serviceIds": {
+                "twitter": "LoFi_Yokai",
+                "smashgg": "413756"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108774455",
+            "phaseId": "2397280",
+            "phaseGroupId": "3455869"
+          },
+          "match": {
+            "id": "lf",
+            "name": "Losers Finals",
+            "smashggId": "Losers Final"
+          },
+          "shortIdentifier": "O",
+          "displayName": "O - lf: ??? vs ???",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "",
+              "participants": [],
+              "inLosers": false
+            },
+            {
+              "name": "",
+              "participants": [],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "108774440",
+      "displayName": "H - gf: low_ult (Low) vs PSA | Kikoho",
+      "start": "00:43:20.233",
+      "end": "00:52:58.316",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402351780002",
+              "handle": "Low",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "low_ult",
+                "smashgg": "180631"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Long Island"
+              },
+              "alias": "low_ult"
+            },
+            "score": 1,
+            "inLosers": true,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "pciel"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202303262229000670000",
+              "handle": "Kikoho",
+              "prefix": "PSA",
+              "serviceIds": {
+                "twitter": "KikohoFGC",
+                "smashgg": "288009"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-CT",
+                "city": "Southington"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "redarc"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "gf",
+          "name": "Grand Finals",
+          "smashggId": "Grand Final"
+        },
+        "game": {
+          "id": "mbtl",
+          "name": "Melty Blood Type Lumina",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBTL",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Type Lumina"
+            },
+            "smashgg": {
+              "id": "36865"
+            },
+            "challonge": {
+              "id": "251352"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202210151951480020000",
+              "handle": "SeaBurn",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "354723",
+                "twitter": "SeaBurnFGC"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Hoboken"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350760000",
+              "handle": "Yokai Teio",
+              "prefix": "LP/BPM",
+              "serviceIds": {
+                "twitter": "LoFi_Yokai",
+                "smashgg": "413756"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108774440",
+            "phaseId": "2397280",
+            "phaseGroupId": "3455869"
+          },
+          "match": {
+            "id": "gf",
+            "name": "Grand Finals",
+            "smashggId": "Grand Final"
+          },
+          "shortIdentifier": "H",
+          "displayName": "H - gf: PSA | Kikoho vs ???",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "PSA | Kikoho",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "288009",
+                  "handle": "Kikoho",
+                  "prefix": "PSA",
+                  "pronouns": "He/Him",
+                  "serviceIds": {
+                    "twitter": "KikohoFGC"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-CT",
+                    "city": "Southington"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "",
+              "participants": [],
+              "inLosers": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-10-10 18-11-38.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2397282",
+  "eventId": "1709285",
+  "start": "00:00:00.000",
+  "end": "00:12:52.716",
+  "sets": [
+    {
+      "id": "108777301",
+      "displayName": "L - ls: LP/WASD/TSB | Lem___________ (Lem) vs SOZ | tofuboi",
+      "start": "00:01:15.116",
+      "end": "00:12:52.716",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402350750000",
+              "handle": "Lem",
+              "prefix": "LP/WASD/TSB",
+              "serviceIds": {
+                "twitter": "Lem___________",
+                "smashgg": "791209",
+                "challonge": "157809460"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              },
+              "alias": "Lem___________"
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "roa",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202603142046477230000",
+              "handle": "tofuboi",
+              "prefix": "SOZ",
+              "serviceIds": {
+                "twitter": "burnt_tofuboi",
+                "smashgg": "1856472"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Valley Cottage"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "arcueid",
+                    "options": {
+                      "moon": "crecent"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ls",
+          "name": "Losers Semis",
+          "smashggId": "Losers Semi-Final"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "Melty Blood Actress Again Current Code",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108777301",
+            "phaseId": "2397282",
+            "phaseGroupId": "3455871"
+          },
+          "match": {
+            "id": "ls",
+            "name": "Losers Semis",
+            "smashggId": "Losers Semi-Final"
+          },
+          "shortIdentifier": "L",
+          "displayName": "L - ls: LP/WASD/TSB | Lem___________ vs SOZ | tofuboi",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "LP/WASD/TSB | Lem___________",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "791209",
+                  "handle": "Lem___________",
+                  "prefix": "LP/WASD/TSB",
+                  "serviceIds": {
+                    "twitter": "Lem___________"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SOZ | tofuboi",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1856472",
+                  "handle": "tofuboi",
+                  "prefix": "SOZ",
+                  "serviceIds": {
+                    "twitter": "burnt_tofuboi"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Valley Cottage"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-10-10 18-11-38.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2397281",
+  "eventId": "1709284",
+  "start": "00:58:21.483",
+  "end": "01:29:04.749",
+  "sets": [
+    {
+      "id": "108777090",
+      "displayName": "K - wf: ALL RISE | Gavv vs WGO | Kidd Cudi (Kidd)",
+      "start": "00:58:21.483",
+      "end": "01:05:21.399",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202607252301163530000",
+              "handle": "Gavv",
+              "prefix": "ALL RISE",
+              "serviceIds": {
+                "twitter": "gavvxyz",
+                "smashgg": "4988408"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202303190120135510000",
+              "handle": "Kidd",
+              "prefix": "WGO",
+              "serviceIds": {
+                "twitter": "Cookiebitz",
+                "smashgg": "574317"
+              },
+              "alias": "Kidd Cudi",
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Weekhawken"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "wf",
+          "name": "Winners Finals",
+          "smashggId": "Winners Final"
+        },
+        "game": {
+          "id": "p4u2",
+          "name": "Persona 4 Arena Ultimax",
+          "shortNames": [
+            "P4U2"
+          ],
+          "hashtags": [
+            "P4U2",
+            "P4U2R",
+            "P4AU"
+          ],
+          "additionalTags": [
+            "Persona 4 Ultimax"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Persona 4 Arena Ultimax"
+            },
+            "smashgg": {
+              "id": "11065"
+            },
+            "challonge": {
+              "id": "23768"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202610102307038030000",
+              "handle": "Fish",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "d202412212107303270000",
+              "handle": "Phazure",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "4094607"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "Persona 4 Arena Ultimax",
+        "messages": [
+          "Persona 4 Arena Ultimax Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108777090",
+            "phaseId": "2397281",
+            "phaseGroupId": "3455870"
+          },
+          "match": {
+            "id": "wf",
+            "name": "Winners Finals",
+            "smashggId": "Winners Final"
+          },
+          "shortIdentifier": "K",
+          "displayName": "K - wf: ALL RISE | Gavv vs WGO | Kidd Cudi",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "ALL RISE | Gavv",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "4988408",
+                  "handle": "Gavv",
+                  "prefix": "ALL RISE",
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "WGO | Kidd Cudi",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "574317",
+                  "handle": "Kidd Cudi",
+                  "prefix": "WGO",
+                  "pronouns": "He/Him",
+                  "serviceIds": {
+                    "twitter": "Cookiebitz"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NJ",
+                    "city": "Weekhawken"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "108777121",
+      "displayName": "V - ls: FISH || SBG | PokeeZARA (Pokee) vs ICHIGO420",
+      "start": "01:07:49.099",
+      "end": "01:11:57.316",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202510112211272100000",
+              "handle": "Pokee",
+              "prefix": "FISH || SBG",
+              "serviceIds": {
+                "smashgg": "3647877"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              },
+              "alias": "PokeeZARA"
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202412120216217250000",
+              "handle": "ICHIGO420",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "3300835"
+              },
+              "pronouns": "They/them",
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Manhattan"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "ls",
+          "name": "Losers Semis",
+          "smashggId": "Losers Semi-Final"
+        },
+        "game": {
+          "id": "p4u2",
+          "name": "Persona 4 Arena Ultimax",
+          "shortNames": [
+            "P4U2"
+          ],
+          "hashtags": [
+            "P4U2",
+            "P4U2R",
+            "P4AU"
+          ],
+          "additionalTags": [
+            "Persona 4 Ultimax"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Persona 4 Arena Ultimax"
+            },
+            "smashgg": {
+              "id": "11065"
+            },
+            "challonge": {
+              "id": "23768"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202610102307038030000",
+              "handle": "Fish",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "d202412212107303270000",
+              "handle": "Phazure",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "4094607"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "Persona 4 Arena Ultimax",
+        "messages": [
+          "Persona 4 Arena Ultimax Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108777121",
+            "phaseId": "2397281",
+            "phaseGroupId": "3455870"
+          },
+          "match": {
+            "id": "ls",
+            "name": "Losers Semis",
+            "smashggId": "Losers Semi-Final"
+          },
+          "shortIdentifier": "V",
+          "displayName": "V - ls: ICHIGO420 vs FISH || SBG | PokeeZARA",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "ICHIGO420",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "3300835",
+                  "handle": "ICHIGO420",
+                  "prefix": null,
+                  "pronouns": "They/them",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Manhattan"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "FISH || SBG | PokeeZARA",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "3647877",
+                  "handle": "PokeeZARA",
+                  "prefix": "FISH || SBG",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "108777122",
+      "displayName": "W - lf: FISH || SBG | PokeeZARA (Pokee) vs WGO | Kidd Cudi (Kidd)",
+      "start": "01:13:18.833",
+      "end": "01:20:09.066",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202510112211272100000",
+              "handle": "Pokee",
+              "prefix": "FISH || SBG",
+              "serviceIds": {
+                "smashgg": "3647877"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              },
+              "alias": "PokeeZARA"
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202303190120135510000",
+              "handle": "Kidd",
+              "prefix": "WGO",
+              "serviceIds": {
+                "twitter": "Cookiebitz",
+                "smashgg": "574317"
+              },
+              "alias": "Kidd Cudi",
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Weekhawken"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "lf",
+          "name": "Losers Finals",
+          "smashggId": "Losers Final"
+        },
+        "game": {
+          "id": "p4u2",
+          "name": "Persona 4 Arena Ultimax",
+          "shortNames": [
+            "P4U2"
+          ],
+          "hashtags": [
+            "P4U2",
+            "P4U2R",
+            "P4AU"
+          ],
+          "additionalTags": [
+            "Persona 4 Ultimax"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Persona 4 Arena Ultimax"
+            },
+            "smashgg": {
+              "id": "11065"
+            },
+            "challonge": {
+              "id": "23768"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202610102307038030000",
+              "handle": "Fish",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "d202412212107303270000",
+              "handle": "Phazure",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "4094607"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "Persona 4 Arena Ultimax",
+        "messages": [
+          "Persona 4 Arena Ultimax Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108777122",
+            "phaseId": "2397281",
+            "phaseGroupId": "3455870"
+          },
+          "match": {
+            "id": "lf",
+            "name": "Losers Finals",
+            "smashggId": "Losers Final"
+          },
+          "shortIdentifier": "W",
+          "displayName": "W - lf: WGO | Kidd Cudi vs FISH || SBG | PokeeZARA",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "WGO | Kidd Cudi",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "574317",
+                  "handle": "Kidd Cudi",
+                  "prefix": "WGO",
+                  "pronouns": "He/Him",
+                  "serviceIds": {
+                    "twitter": "Cookiebitz"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NJ",
+                    "city": "Weekhawken"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "FISH || SBG | PokeeZARA",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "3647877",
+                  "handle": "PokeeZARA",
+                  "prefix": "FISH || SBG",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "108777091",
+      "displayName": "L - gf: Pokee vs Gavv",
+      "start": "01:22:19.633",
+      "end": "01:29:04.749",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202610102334499720000",
+              "handle": "Pokee",
+              "prefix": null,
+              "serviceIds": {}
+            },
+            "score": 0,
+            "inLosers": true,
+            "comment": "Grey"
+          },
+          {
+            "person": {
+              "id": "d202610102334314440000",
+              "handle": "Gavv",
+              "prefix": null,
+              "serviceIds": {}
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "Yellow"
+          }
+        ],
+        "match": {
+          "id": "gf",
+          "name": "Grand Finals",
+          "smashggId": "Grand Final"
+        },
+        "game": {
+          "id": "p4u2",
+          "name": "Persona 4 Arena Ultimax",
+          "shortNames": [
+            "P4U2"
+          ],
+          "hashtags": [
+            "P4U2",
+            "P4U2R",
+            "P4AU"
+          ],
+          "additionalTags": [
+            "Persona 4 Ultimax"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Persona 4 Arena Ultimax"
+            },
+            "smashgg": {
+              "id": "11065"
+            },
+            "challonge": {
+              "id": "23768"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202610102307038030000",
+              "handle": "Fish",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "d202412212107303270000",
+              "handle": "Phazure",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "4094607"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #60",
+        "event": "Persona 4 Arena Ultimax",
+        "messages": [
+          "Persona 4 Arena Ultimax Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "108777091",
+            "phaseId": "2397281",
+            "phaseGroupId": "3455870"
+          },
+          "match": {
+            "id": "gf",
+            "name": "Grand Finals",
+            "smashggId": "Grand Final"
+          },
+          "shortIdentifier": "L",
+          "displayName": "L - gf: ALL RISE | Gavv vs FISH || SBG | PokeeZARA",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "ALL RISE | Gavv",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "4988408",
+                  "handle": "Gavv",
+                  "prefix": "ALL RISE",
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "FISH || SBG | PokeeZARA",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "3647877",
+                  "handle": "PokeeZARA",
+                  "prefix": "FISH || SBG",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
