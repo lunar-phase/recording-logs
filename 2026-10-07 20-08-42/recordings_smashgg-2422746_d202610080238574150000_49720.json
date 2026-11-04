@@ -1,165 +1,21 @@
 {
+  "uploadId": "HOrfLQipF_Q",
   "format": "1",
   "version": "0.10.0",
   "file": "..\\2026-10-07 20-08-42.mkv",
   "bracketService": "smashgg",
   "phaseId": "2422746",
   "eventId": "1729194",
-  "start": "02:30:13.232",
-  "end": "04:01:14.282",
-  "thumbnailTimestamp": "03:19:35.599",
+  "phaseName": "Top 4",
+  "start": "02:30:03",
+  "end": "04:01:16",
+  "thumbnailTimestamp": "03:24:15.149",
   "sets": [
     {
-      "id": "108644640",
-      "displayName": "L - ls: trifmoney vs iDrop",
+      "id": "108644625",
+      "displayName": "F - wf: Bubbles | Snixy vs NYCMastermike",
       "start": "02:34:20.000",
-      "end": "02:48:34.116",
-      "state": {
-        "players": [
-          {
-            "person": {
-              "id": "d202309140054224180000",
-              "handle": "trifmoney",
-              "prefix": null,
-              "serviceIds": {
-                "twitter": "trifmoney",
-                "smashgg": "4194"
-              },
-              "location": {
-                "country": "US",
-                "state": "US-NY",
-                "city": "Brooklyn"
-              }
-            },
-            "score": 0,
-            "inLosers": false,
-            "comment": ""
-          },
-          {
-            "person": {
-              "id": "d202306080126336000000",
-              "handle": "iDrop",
-              "prefix": null,
-              "serviceIds": {
-                "challonge": "203650020",
-                "twitter": "iDrop_",
-                "smashgg": "155969"
-              },
-              "location": {
-                "country": "US",
-                "state": "US-NY",
-                "city": "Queens"
-              }
-            },
-            "score": 0,
-            "inLosers": false,
-            "comment": ""
-          }
-        ],
-        "match": {
-          "id": "ls",
-          "name": "Losers Semis",
-          "smashggId": "Losers Semi-Final"
-        },
-        "game": {
-          "id": "",
-          "name": "Mystery Game",
-          "shortNames": [],
-          "hashtags": [],
-          "serviceInfo": {}
-        },
-        "commentators": [
-          {
-            "person": {
-              "id": "d202306080126336000000",
-              "handle": "iDrop",
-              "prefix": null,
-              "serviceIds": {
-                "challonge": "203650020",
-                "twitter": "iDrop_",
-                "smashgg": "155969"
-              },
-              "location": {
-                "country": "US",
-                "state": "US-NY",
-                "city": "Queens"
-              }
-            }
-          },
-          {
-            "person": {
-              "id": "d202008220402350750002",
-              "handle": "Liston",
-              "prefix": null,
-              "serviceIds": {
-                "twitter": "ListonthePrince"
-              },
-              "pronouns": "He/Him"
-            }
-          }
-        ],
-        "tournament": "Next Level Battle Circuit 454",
-        "event": "",
-        "messages": [],
-        "set": {
-          "serviceInfo": {
-            "serviceName": "smashgg",
-            "id": "108644640",
-            "phaseId": "2422746",
-            "phaseGroupId": "3488986"
-          },
-          "match": {
-            "id": "ls",
-            "name": "Losers Semis",
-            "smashggId": "Losers Semi-Final"
-          },
-          "shortIdentifier": "L",
-          "displayName": "L - ls: FreeLuigi | trifmoney vs iDrop",
-          "completedAt": null,
-          "entrants": [
-            {
-              "name": "FreeLuigi | trifmoney",
-              "participants": [
-                {
-                  "serviceName": "smashgg",
-                  "serviceId": "4194",
-                  "handle": "trifmoney",
-                  "prefix": "FreeLuigi",
-                  "serviceIds": {
-                    "twitter": "trifmoney"
-                  },
-                  "location": {
-                    "country": "US",
-                    "state": "US-NY",
-                    "city": "Brooklyn"
-                  }
-                }
-              ],
-              "inLosers": false
-            },
-            {
-              "name": "iDrop",
-              "participants": [
-                {
-                  "serviceName": "smashgg",
-                  "serviceId": "155969",
-                  "handle": "iDrop",
-                  "prefix": null,
-                  "serviceIds": {
-                    "twitter": "iDrop_"
-                  },
-                  "location": {
-                    "country": "US",
-                    "state": "US-NY",
-                    "city": "Queens"
-                  }
-                }
-              ],
-              "inLosers": false
-            }
-          ]
-        }
-      }
+      "end": "02:48:34.116"
     },
     {
       "id": "108644640",
@@ -431,7 +287,7 @@
     {
       "id": "108644626",
       "displayName": "G - tf: NYCMastermike vs trifmoney",
-      "start": "03:29:21.000",
+      "start": "03:19:30",
       "end": "03:47:25.849",
       "state": {
         "players": [
