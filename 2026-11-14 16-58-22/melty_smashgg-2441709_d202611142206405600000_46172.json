@@ -1,0 +1,1473 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-11-14 16-58-22.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2441709",
+  "eventId": "1743779",
+  "start": "00:08:16.016",
+  "end": "02:06:35.883",
+  "sets": [
+    {
+      "id": "110161782",
+      "displayName": "G - ws: DSRL | ea vs F O X",
+      "start": "00:09:39.000",
+      "end": "00:15:06.083",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202511090023073640000",
+              "handle": "ea",
+              "prefix": "DSRL",
+              "serviceIds": {
+                "smashgg": "2260195"
+              },
+              "pronouns": "They/it"
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "kouma",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "akiha",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ws",
+          "name": "Winners Semis",
+          "smashggId": "Winners Semi-Final"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350590000",
+              "handle": "j.g.",
+              "prefix": "IA",
+              "serviceIds": {
+                "twitter": "jdotgdot1",
+                "smashgg": "353501"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110161782",
+            "phaseId": "2441709",
+            "phaseGroupId": "3513105"
+          },
+          "match": {
+            "id": "ws",
+            "name": "Winners Semis",
+            "smashggId": "Winners Semi-Final"
+          },
+          "shortIdentifier": "G",
+          "displayName": "G - ws: F O X vs DSRL | ea",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "F O X",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "249913",
+                  "handle": "F O X",
+                  "prefix": null,
+                  "pronouns": "He/Him",
+                  "serviceIds": {
+                    "twitter": "MakotoFOX_"
+                  },
+                  "location": {
+                    "country": "US"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "DSRL | ea",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2260195",
+                  "handle": "ea",
+                  "prefix": "DSRL",
+                  "pronouns": "They/it",
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110161783",
+      "displayName": "H - ws: SOZ | tofuboi vs IA | j.g.",
+      "start": "00:18:03.000",
+      "end": "00:23:45.449",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202603142046477230000",
+              "handle": "tofuboi",
+              "prefix": "SOZ",
+              "serviceIds": {
+                "twitter": "burnt_tofuboi",
+                "smashgg": "1856472"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Valley Cottage"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "arcueid",
+                    "options": {
+                      "moon": "crecent"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202008220402350590000",
+              "handle": "j.g.",
+              "prefix": "IA",
+              "serviceIds": {
+                "twitter": "jdotgdot1",
+                "smashgg": "353501"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Bayside"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "ciel",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ws",
+          "name": "Winners Semis",
+          "smashggId": "Winners Semi-Final"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110161783",
+            "phaseId": "2441709",
+            "phaseGroupId": "3513105"
+          },
+          "match": {
+            "id": "ws",
+            "name": "Winners Semis",
+            "smashggId": "Winners Semi-Final"
+          },
+          "shortIdentifier": "H",
+          "displayName": "H - ws: IA | j.g. vs SOZ | tofuboi",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "IA | j.g.",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "353501",
+                  "handle": "j.g.",
+                  "prefix": "IA",
+                  "serviceIds": {
+                    "twitter": "jdotgdot1"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Bayside"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SOZ | tofuboi",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1856472",
+                  "handle": "tofuboi",
+                  "prefix": "SOZ",
+                  "serviceIds": {
+                    "twitter": "burnt_tofuboi"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Valley Cottage"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110161813",
+      "displayName": "P - lq: DSRL | ea vs SaltySpitoon | Salty",
+      "start": "00:25:47.666",
+      "end": "00:34:26.833",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202511090023073640000",
+              "handle": "ea",
+              "prefix": "DSRL",
+              "serviceIds": {
+                "smashgg": "2260195"
+              },
+              "pronouns": "They/it"
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "kouma",
+                    "options": {
+                      "moon": "crecent"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202211200208029930000",
+              "handle": "Salty",
+              "prefix": "SaltySpitoon",
+              "serviceIds": {
+                "smashgg": "1799874"
+              },
+              "pronouns": "he/him"
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "maids",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lq",
+          "name": "Losers Quarters",
+          "smashggId": "Losers Quarter-Final"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110161813",
+            "phaseId": "2441709",
+            "phaseGroupId": "3513105"
+          },
+          "match": {
+            "id": "lq",
+            "name": "Losers Quarters",
+            "smashggId": "Losers Quarter-Final"
+          },
+          "shortIdentifier": "P",
+          "displayName": "P - lq: DSRL | ea vs SaltySpitoon | Salty",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "DSRL | ea",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2260195",
+                  "handle": "ea",
+                  "prefix": "DSRL",
+                  "pronouns": "They/it",
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SaltySpitoon | Salty",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1799874",
+                  "handle": "Salty",
+                  "prefix": "SaltySpitoon",
+                  "pronouns": "he/him",
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110161814",
+      "displayName": "Q - lq: EJay vs SOZ | tofuboi",
+      "start": "00:38:24.649",
+      "end": "00:46:49.066",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402350290001",
+              "handle": "EJay",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "EJayCV",
+                "smashgg": "472237"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Bronx"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "ciel",
+                    "options": {
+                      "moon": "crecent"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202603142046477230000",
+              "handle": "tofuboi",
+              "prefix": "SOZ",
+              "serviceIds": {
+                "twitter": "burnt_tofuboi",
+                "smashgg": "1856472"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Valley Cottage"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "arcueid",
+                    "options": {
+                      "moon": "crecent"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lq",
+          "name": "Losers Quarters",
+          "smashggId": "Losers Quarter-Final"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110161814",
+            "phaseId": "2441709",
+            "phaseGroupId": "3513105"
+          },
+          "match": {
+            "id": "lq",
+            "name": "Losers Quarters",
+            "smashggId": "Losers Quarter-Final"
+          },
+          "shortIdentifier": "Q",
+          "displayName": "Q - lq: SOZ | tofuboi vs EJay",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "SOZ | tofuboi",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1856472",
+                  "handle": "tofuboi",
+                  "prefix": "SOZ",
+                  "serviceIds": {
+                    "twitter": "burnt_tofuboi"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Valley Cottage"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "EJay",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "472237",
+                  "handle": "EJay",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "EJayCV"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Bronx"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110161784",
+      "displayName": "I - wf: F O X vs IA | j.g.",
+      "start": "00:51:03.999",
+      "end": "01:03:25.549",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "akiha",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202008220402350590000",
+              "handle": "j.g.",
+              "prefix": "IA",
+              "serviceIds": {
+                "twitter": "jdotgdot1",
+                "smashgg": "353501"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Bayside"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "ciel",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "wf",
+          "name": "Winners Finals",
+          "smashggId": "Winners Final"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202211200208029930000",
+              "handle": "Salty",
+              "prefix": "SaltySpitoon",
+              "serviceIds": {
+                "smashgg": "1799874"
+              },
+              "pronouns": "he/him"
+            }
+          },
+          {
+            "person": {
+              "id": "d202511090023073640000",
+              "handle": "ea",
+              "prefix": "DSRL",
+              "serviceIds": {
+                "smashgg": "2260195"
+              },
+              "pronouns": "They/it"
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [
+          "Avatar Legends up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110161784",
+            "phaseId": "2441709",
+            "phaseGroupId": "3513105"
+          },
+          "match": {
+            "id": "wf",
+            "name": "Winners Finals",
+            "smashggId": "Winners Final"
+          },
+          "shortIdentifier": "I",
+          "displayName": "I - wf: F O X vs IA | j.g.",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "F O X",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "249913",
+                  "handle": "F O X",
+                  "prefix": null,
+                  "pronouns": "He/Him",
+                  "serviceIds": {
+                    "twitter": "MakotoFOX_"
+                  },
+                  "location": {
+                    "country": "US"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "IA | j.g.",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "353501",
+                  "handle": "j.g.",
+                  "prefix": "IA",
+                  "serviceIds": {
+                    "twitter": "jdotgdot1"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Bayside"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110161815",
+      "displayName": "R - ls: SOZ | tofuboi vs SaltySpitoon | Salty",
+      "start": "01:04:21.833",
+      "end": "01:10:13.016",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202603142046477230000",
+              "handle": "tofuboi",
+              "prefix": "SOZ",
+              "serviceIds": {
+                "twitter": "burnt_tofuboi",
+                "smashgg": "1856472"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Valley Cottage"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "arcueid",
+                    "options": {
+                      "moon": "crecent"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202211200208029930000",
+              "handle": "Salty",
+              "prefix": "SaltySpitoon",
+              "serviceIds": {
+                "smashgg": "1799874"
+              },
+              "pronouns": "he/him"
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "maids",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ls",
+          "name": "Losers Semis",
+          "smashggId": "Losers Semi-Final"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202511090023073640000",
+              "handle": "ea",
+              "prefix": "DSRL",
+              "serviceIds": {
+                "smashgg": "2260195"
+              },
+              "pronouns": "They/it"
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [
+          "Avatar Legends up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110161815",
+            "phaseId": "2441709",
+            "phaseGroupId": "3513105"
+          },
+          "match": {
+            "id": "ls",
+            "name": "Losers Semis",
+            "smashggId": "Losers Semi-Final"
+          },
+          "shortIdentifier": "R",
+          "displayName": "R - ls: SaltySpitoon | Salty vs SOZ | tofuboi",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "SaltySpitoon | Salty",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1799874",
+                  "handle": "Salty",
+                  "prefix": "SaltySpitoon",
+                  "pronouns": "he/him",
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SOZ | tofuboi",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1856472",
+                  "handle": "tofuboi",
+                  "prefix": "SOZ",
+                  "serviceIds": {
+                    "twitter": "burnt_tofuboi"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Valley Cottage"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110161816",
+      "displayName": "S - lf: F O X vs SaltySpitoon | Salty",
+      "start": "01:11:36.699",
+      "end": "01:21:34.116",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "akiha",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202211200208029930000",
+              "handle": "Salty",
+              "prefix": "SaltySpitoon",
+              "serviceIds": {
+                "smashgg": "1799874"
+              },
+              "pronouns": "he/him"
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "maids",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lf",
+          "name": "Losers Finals",
+          "smashggId": "Losers Final"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350590000",
+              "handle": "j.g.",
+              "prefix": "IA",
+              "serviceIds": {
+                "twitter": "jdotgdot1",
+                "smashgg": "353501"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Bayside"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202511090023073640000",
+              "handle": "ea",
+              "prefix": "DSRL",
+              "serviceIds": {
+                "smashgg": "2260195"
+              },
+              "pronouns": "They/it"
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [
+          "Avatar Legends up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110161816",
+            "phaseId": "2441709",
+            "phaseGroupId": "3513105"
+          },
+          "match": {
+            "id": "lf",
+            "name": "Losers Finals",
+            "smashggId": "Losers Final"
+          },
+          "shortIdentifier": "S",
+          "displayName": "S - lf: F O X vs SaltySpitoon | Salty",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "F O X",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "249913",
+                  "handle": "F O X",
+                  "prefix": null,
+                  "pronouns": "He/Him",
+                  "serviceIds": {
+                    "twitter": "MakotoFOX_"
+                  },
+                  "location": {
+                    "country": "US"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SaltySpitoon | Salty",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1799874",
+                  "handle": "Salty",
+                  "prefix": "SaltySpitoon",
+                  "pronouns": "he/him",
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110161785",
+      "displayName": "J - tf: IA | j.g. vs SaltySpitoon | Salty",
+      "start": "01:24:56.633",
+      "end": "01:52:19.749",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402350590000",
+              "handle": "j.g.",
+              "prefix": "IA",
+              "serviceIds": {
+                "twitter": "jdotgdot1",
+                "smashgg": "353501"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Bayside"
+              }
+            },
+            "score": 2,
+            "inLosers": true,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "ciel",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202211200208029930000",
+              "handle": "Salty",
+              "prefix": "SaltySpitoon",
+              "serviceIds": {
+                "smashgg": "1799874"
+              },
+              "pronouns": "he/him"
+            },
+            "score": 2,
+            "inLosers": true,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "maids",
+                    "options": {
+                      "moon": "full"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "tf",
+          "name": "True Finals",
+          "smashggId": "Grand Final Reset"
+        },
+        "game": {
+          "id": "melty",
+          "name": "Melty Blood Actress Again Current Code",
+          "shortNames": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "hashtags": [
+            "MBAACC",
+            "メルブラ"
+          ],
+          "additionalTags": [
+            "Melty Blood",
+            "Melty"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Melty Blood: Actress Again: Current Code"
+            },
+            "smashgg": {
+              "id": "22407"
+            },
+            "challonge": {
+              "id": "306"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350320001",
+              "handle": "F O X",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "MakotoFOX_",
+                "smashgg": "249913"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202511090023073640000",
+              "handle": "ea",
+              "prefix": "DSRL",
+              "serviceIds": {
+                "smashgg": "2260195"
+              },
+              "pronouns": "They/it"
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [
+          "Avatar Legends up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110161785",
+            "phaseId": "2441709",
+            "phaseGroupId": "3513105"
+          },
+          "match": {
+            "id": "gf",
+            "name": "Grand Finals",
+            "smashggId": "Grand Final"
+          },
+          "shortIdentifier": "J",
+          "displayName": "J - gf: IA | j.g. vs SaltySpitoon | Salty",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "IA | j.g.",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "353501",
+                  "handle": "j.g.",
+                  "prefix": "IA",
+                  "serviceIds": {
+                    "twitter": "jdotgdot1"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Bayside"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SaltySpitoon | Salty",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1799874",
+                  "handle": "Salty",
+                  "prefix": "SaltySpitoon",
+                  "pronouns": "he/him",
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

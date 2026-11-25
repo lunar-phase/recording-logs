@@ -1,0 +1,183 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-11-14 17-32-37.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2441708",
+  "eventId": "1743778",
+  "start": "00:00:00.000",
+  "end": "00:53:53.216",
+  "sets": [
+    {
+      "id": "preview_3513104_1_1",
+      "displayName": "A - ft10: Phazure vs Highwind",
+      "start": "00:00:50.499",
+      "end": "00:53:53.216",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202412212107303270000",
+              "handle": "Phazure",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "4094607"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 9,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202106132024532480000",
+              "handle": "Highwind",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "1688401"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            },
+            "score": 7,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "ft10",
+          "name": "First to 10",
+          "smashggId": null
+        },
+        "game": {
+          "id": "p4u2",
+          "name": "Persona 4 Arena Ultimax",
+          "shortNames": [
+            "P4U2"
+          ],
+          "hashtags": [
+            "P4U2",
+            "P4U2R",
+            "P4AU"
+          ],
+          "additionalTags": [
+            "Persona 4 Ultimax"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Persona 4 Arena Ultimax"
+            },
+            "smashgg": {
+              "id": "11065"
+            },
+            "challonge": {
+              "id": "23768"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202303190120135510000",
+              "handle": "Kidd",
+              "prefix": "WGO",
+              "serviceIds": {
+                "twitter": "Cookiebitz",
+                "smashgg": "574317"
+              },
+              "alias": "Kidd Cudi",
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Weekhawken"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202411092354377400000",
+              "handle": "LOTU5",
+              "prefix": "AONI",
+              "serviceIds": {
+                "smashgg": "559033"
+              },
+              "pronouns": "He/They",
+              "alias": "LO7U5",
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Jersey City"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #61",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "preview_3513104_1_1",
+            "phaseId": "2441708",
+            "phaseGroupId": "3513104"
+          },
+          "match": {
+            "id": "w1",
+            "name": "Winners Round 1",
+            "smashggId": "Winners Round 1"
+          },
+          "shortIdentifier": "A",
+          "displayName": "A - w1: Highwind vs Phazure",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "Highwind",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1688401",
+                  "handle": "Highwind",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Phazure",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "4094607",
+                  "handle": "Phazure",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
