@@ -1,0 +1,136 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-12-02 20-00-16.mkv",
+  "start": "00:04:34.850",
+  "end": "00:22:11.267",
+  "sets": [
+    {
+      "id": null,
+      "displayName": "w1: Nellioness vs T@NE",
+      "start": "00:15:20.067",
+      "end": "00:22:11.267",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202511270111020450001",
+              "handle": "Nellioness",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "4802970"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "kimberly",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202612030112482420000",
+              "handle": "T@NE",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "5672907"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "ken",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "w1",
+          "name": "Winners Round 1",
+          "smashggId": "Winners Round 1"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202307060025556140000",
+              "handle": "Ortega",
+              "prefix": "IRON GRD",
+              "serviceIds": {
+                "twitter": "Ettempte",
+                "smashgg": "1351232"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "Lyndhurst"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 462",
+        "event": "",
+        "messages": [],
+        "set": {}
+      }
+    }
+  ]
+}
