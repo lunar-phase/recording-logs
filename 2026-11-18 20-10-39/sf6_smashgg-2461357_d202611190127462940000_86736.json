@@ -1,0 +1,1662 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-11-18 20-10-39.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2461357",
+  "eventId": "1759283",
+  "start": "00:09:30.000",
+  "end": "01:37:03.216",
+  "userData": {
+    "featuring": "SonicSol, SumThin"
+  },
+  "sets": [
+    {
+      "id": "110312715",
+      "displayName": "A - wq: Clivus105 vs T@NE",
+      "start": "00:09:52.216",
+      "end": "00:13:34.883",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202510300040100700000",
+              "handle": "Clivus105",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "1282424"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-FL",
+                "city": "Orlando"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202611120140563600000",
+              "handle": "T@NE",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "5686343"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "wq",
+          "name": "Winners Quarters",
+          "smashggId": "Winners Quarter-Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312715",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "wq",
+            "name": "Winners Quarters",
+            "smashggId": "Winners Quarter-Final"
+          },
+          "shortIdentifier": "A",
+          "displayName": "A - wq: T@NE vs Clivus105",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "T@NE",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "5686343",
+                  "handle": "T@NE",
+                  "prefix": null,
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Clivus105",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1282424",
+                  "handle": "Clivus105",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-FL",
+                    "city": "Orlando"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110312718",
+      "displayName": "C - ws: Clivus105 vs iDrop",
+      "start": "00:24:25.083",
+      "end": "00:28:27.916",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202510300040100700000",
+              "handle": "Clivus105",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "1282424"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-FL",
+                "city": "Orlando"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "mai",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202306080126336000000",
+              "handle": "iDrop",
+              "prefix": null,
+              "serviceIds": {
+                "challonge": "203650020",
+                "twitter": "iDrop_",
+                "smashgg": "155969"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "chun-li",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ws",
+          "name": "Winners Semis",
+          "smashggId": "Winners Semi-Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312718",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "ws",
+            "name": "Winners Semis",
+            "smashggId": "Winners Semi-Final"
+          },
+          "shortIdentifier": "C",
+          "displayName": "C - ws: iDrop vs Clivus105",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "iDrop",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "155969",
+                  "handle": "iDrop",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "iDrop_"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Queens"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Clivus105",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1282424",
+                  "handle": "Clivus105",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-FL",
+                    "city": "Orlando"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110312719",
+      "displayName": "D - ws: SonicSol vs MADHouse | SumThin",
+      "start": "00:30:42.899",
+      "end": "00:36:36.449",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "c-viper",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202611190126531710000",
+              "handle": "SumThin",
+              "prefix": "MADHouse",
+              "serviceIds": {
+                "twitter": "JustDenzel_",
+                "smashgg": "2513272"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-CA",
+                "city": "Fremont"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sagat",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ws",
+          "name": "Winners Semis",
+          "smashggId": "Winners Semi-Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312719",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "ws",
+            "name": "Winners Semis",
+            "smashggId": "Winners Semi-Final"
+          },
+          "shortIdentifier": "D",
+          "displayName": "D - ws: SonicSol vs MADHouse | SumThin",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "SonicSol",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "156057",
+                  "handle": "SonicSol",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "sonic_sol"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Queens"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "MADHouse | SumThin",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2513272",
+                  "handle": "SumThin",
+                  "prefix": "MADHouse",
+                  "serviceIds": {
+                    "twitter": "JustDenzel_"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-CA",
+                    "city": "Fremont"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110312734",
+      "displayName": "I - lq: trifmoney vs Clivus105",
+      "start": "00:37:59.233",
+      "end": "00:42:52.849",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202309140054224180000",
+              "handle": "trifmoney",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "trifmoney",
+                "smashgg": "4194"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "leather",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "mai",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202510300040100700000",
+              "handle": "Clivus105",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "1282424"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-FL",
+                "city": "Orlando"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "denim",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "mai",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lq",
+          "name": "Losers Quarters",
+          "smashggId": "Losers Quarter-Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312734",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "lq",
+            "name": "Losers Quarters",
+            "smashggId": "Losers Quarter-Final"
+          },
+          "shortIdentifier": "I",
+          "displayName": "I - lq: Clivus105 vs FreeLuigi | trifmoney",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "Clivus105",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1282424",
+                  "handle": "Clivus105",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-FL",
+                    "city": "Orlando"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "FreeLuigi | trifmoney",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "4194",
+                  "handle": "trifmoney",
+                  "prefix": "FreeLuigi",
+                  "serviceIds": {
+                    "twitter": "trifmoney"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110312720",
+      "displayName": "E - wf: iDrop vs SonicSol",
+      "start": "00:44:24.899",
+      "end": "00:51:58.199",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202306080126336000000",
+              "handle": "iDrop",
+              "prefix": null,
+              "serviceIds": {
+                "challonge": "203650020",
+                "twitter": "iDrop_",
+                "smashgg": "155969"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "chun-li",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "c-viper",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              },
+              {
+                "characters": [
+                  {
+                    "id": "arjun",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "wf",
+          "name": "Winners Finals",
+          "smashggId": "Winners Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312720",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "wf",
+            "name": "Winners Finals",
+            "smashggId": "Winners Final"
+          },
+          "shortIdentifier": "E",
+          "displayName": "E - wf: iDrop vs SonicSol",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "iDrop",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "155969",
+                  "handle": "iDrop",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "iDrop_"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Queens"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SonicSol",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "156057",
+                  "handle": "SonicSol",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "sonic_sol"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Queens"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110312733",
+      "displayName": "H - lq: MADHouse | SumThin vs TONE (T@NE)",
+      "start": "00:53:48.649",
+      "end": "00:56:43.449",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202611190126531710000",
+              "handle": "SumThin",
+              "prefix": "MADHouse",
+              "serviceIds": {
+                "twitter": "JustDenzel_",
+                "smashgg": "2513272"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-CA",
+                "city": "Fremont"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sagat",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202611120140563600000",
+              "handle": "T@NE",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "5686343"
+              },
+              "alias": "TONE"
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "ken",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lq",
+          "name": "Losers Quarters",
+          "smashggId": "Losers Quarter-Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312733",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "lq",
+            "name": "Losers Quarters",
+            "smashggId": "Losers Quarter-Final"
+          },
+          "shortIdentifier": "H",
+          "displayName": "H - lq: MADHouse | SumThin vs T@NE",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "MADHouse | SumThin",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2513272",
+                  "handle": "SumThin",
+                  "prefix": "MADHouse",
+                  "serviceIds": {
+                    "twitter": "JustDenzel_"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-CA",
+                    "city": "Fremont"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "T@NE",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "5686343",
+                  "handle": "T@NE",
+                  "prefix": null,
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110312735",
+      "displayName": "J - ls: MADHouse | SumThin vs Clivus105",
+      "start": "00:58:35.916",
+      "end": "01:03:40.433",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202611190126531710000",
+              "handle": "SumThin",
+              "prefix": "MADHouse",
+              "serviceIds": {
+                "twitter": "JustDenzel_",
+                "smashgg": "2513272"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-CA",
+                "city": "Fremont"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sagat",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202510300040100700000",
+              "handle": "Clivus105",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "1282424"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-FL",
+                "city": "Orlando"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "mai",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ls",
+          "name": "Losers Semis",
+          "smashggId": "Losers Semi-Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312735",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "ls",
+            "name": "Losers Semis",
+            "smashggId": "Losers Semi-Final"
+          },
+          "shortIdentifier": "J",
+          "displayName": "J - ls: ??? vs Clivus105",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "",
+              "participants": [],
+              "inLosers": false
+            },
+            {
+              "name": "Clivus105",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1282424",
+                  "handle": "Clivus105",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-FL",
+                    "city": "Orlando"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110312736",
+      "displayName": "K - lf: MADHouse | SumThin vs SonicSol",
+      "start": "01:06:07.599",
+      "end": "01:15:16.516",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202611190126531710000",
+              "handle": "SumThin",
+              "prefix": "MADHouse",
+              "serviceIds": {
+                "twitter": "JustDenzel_",
+                "smashgg": "2513272"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-CA",
+                "city": "Fremont"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sagat",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "arjun",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lf",
+          "name": "Losers Finals",
+          "smashggId": "Losers Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202306080126336000000",
+              "handle": "iDrop",
+              "prefix": null,
+              "serviceIds": {
+                "challonge": "203650020",
+                "twitter": "iDrop_",
+                "smashgg": "155969"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312736",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "lf",
+            "name": "Losers Finals",
+            "smashggId": "Losers Final"
+          },
+          "shortIdentifier": "K",
+          "displayName": "K - lf: SonicSol vs MADHouse | SumThin",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "SonicSol",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "156057",
+                  "handle": "SonicSol",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "sonic_sol"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Queens"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "MADHouse | SumThin",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2513272",
+                  "handle": "SumThin",
+                  "prefix": "MADHouse",
+                  "serviceIds": {
+                    "twitter": "JustDenzel_"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-CA",
+                    "city": "Fremont"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110312721",
+      "displayName": "F - gf: iDrop vs SonicSol",
+      "start": "01:16:27.733",
+      "end": "01:32:18.499",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202306080126336000000",
+              "handle": "iDrop",
+              "prefix": null,
+              "serviceIds": {
+                "challonge": "203650020",
+                "twitter": "iDrop_",
+                "smashgg": "155969"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "chun-li",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Queens"
+              }
+            },
+            "score": 2,
+            "inLosers": true,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "arjun",
+                    "options": {
+                      "controls": "classic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "gf",
+          "name": "Grand Finals",
+          "smashggId": "Grand Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312721",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "gf",
+            "name": "Grand Finals",
+            "smashggId": "Grand Final"
+          },
+          "shortIdentifier": "F",
+          "displayName": "F - gf: iDrop vs SonicSol",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "iDrop",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "155969",
+                  "handle": "iDrop",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "iDrop_"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Queens"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "SonicSol",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "156057",
+                  "handle": "SonicSol",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "sonic_sol"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Queens"
+                  }
+                }
+              ],
+              "inLosers": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-11-18 20-10-39.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2461357",
+  "eventId": "1759283",
+  "start": "00:00:00.000",
+  "end": "00:13:34.883",
+  "sets": [
+    {
+      "id": "110312715",
+      "displayName": "A - wq: Clivus105 vs T@NE",
+      "start": "00:09:52.216",
+      "end": "00:13:34.883",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202510300040100700000",
+              "handle": "Clivus105",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "1282424"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-FL",
+                "city": "Orlando"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202611120140563600000",
+              "handle": "T@NE",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "5686343"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "wq",
+          "name": "Winners Quarters",
+          "smashggId": "Winners Quarter-Final"
+        },
+        "game": {
+          "id": "sf6",
+          "name": "Street Fighter 6",
+          "shortNames": [
+            "SF6"
+          ],
+          "hashtags": [
+            "SF6"
+          ],
+          "additionalTags": [
+            "Street Fighter"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Street Fighter 6"
+            },
+            "smashgg": {
+              "id": "43868"
+            },
+            "challonge": {
+              "id": "293490"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402351130001",
+              "handle": "SonicSol",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "sonic_sol",
+                "smashgg": "156057"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402350750002",
+              "handle": "Liston",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "ListonthePrince"
+              },
+              "pronouns": "He/Him"
+            }
+          }
+        ],
+        "tournament": "Next Level Battle Circuit 460",
+        "event": "",
+        "messages": [],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "110312715",
+            "phaseId": "2461357",
+            "phaseGroupId": "3537494"
+          },
+          "match": {
+            "id": "wq",
+            "name": "Winners Quarters",
+            "smashggId": "Winners Quarter-Final"
+          },
+          "shortIdentifier": "A",
+          "displayName": "A - wq: T@NE vs Clivus105",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "T@NE",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "5686343",
+                  "handle": "T@NE",
+                  "prefix": null,
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Clivus105",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1282424",
+                  "handle": "Clivus105",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-FL",
+                    "city": "Orlando"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
