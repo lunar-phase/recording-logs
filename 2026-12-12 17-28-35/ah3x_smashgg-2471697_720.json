@@ -1,0 +1,619 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-12-12 17-28-35.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2471697",
+  "eventId": "1767311",
+  "start": "00:00:00.000",
+  "end": "00:55:43.916",
+  "sets": [
+    {
+      "id": "111150494",
+      "displayName": "J - wf: LegendaryBlueShirt vs nadakaineko",
+      "start": "00:04:42.816",
+      "end": "00:18:00.083",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202612122230278600000",
+              "handle": "LegendaryBlueShirt",
+              "prefix": null,
+              "serviceIds": {}
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202612122219081750000",
+              "handle": "nadakaineko",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "2282711"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-DE",
+                "city": "Wilmington"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": []
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "wf",
+          "name": "Winners Finals",
+          "smashggId": "Winners Final"
+        },
+        "game": {
+          "id": "ah3x",
+          "name": "Arcana Heart 3 LMSS Xtend",
+          "shortNames": [],
+          "hashtags": [
+            "AH3LMSS"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND"
+            },
+            "smashgg": {
+              "id": "47488"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202612122230055580000",
+              "handle": "sibladeko",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "Arcana Heart Love Max Six Stars XTEND",
+        "messages": [
+          "AH3X Top 4 Coming up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111150494",
+            "phaseId": "2471697",
+            "phaseGroupId": "3550973"
+          },
+          "match": {
+            "id": "wf",
+            "name": "Winners Finals",
+            "smashggId": "Winners Final"
+          },
+          "shortIdentifier": "J",
+          "displayName": "J - wf: nadakaineko vs LegendaryBlueShirt",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "nadakaineko",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2282711",
+                  "handle": "nadakaineko",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-DE",
+                    "city": "Wilmington"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "LegendaryBlueShirt",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "216598",
+                  "handle": "LegendaryBlueShirt",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "LegendBlueShirt"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-CA",
+                    "city": "San Bruno"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111150525",
+      "displayName": "T - ls: sibladeko vs Batmandanceparty (BATMANDANCEPARTY)",
+      "start": "00:20:25.599",
+      "end": "00:24:51.949",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202612122230055580000",
+              "handle": "sibladeko",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "5719569"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202008220402349950000",
+              "handle": "BATMANDANCEPARTY",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "965230"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "South Amboy"
+              },
+              "alias": "Batmandanceparty"
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "ls",
+          "name": "Losers Semis",
+          "smashggId": "Losers Semi-Final"
+        },
+        "game": {
+          "id": "ah3x",
+          "name": "Arcana Heart 3 LMSS Xtend",
+          "shortNames": [],
+          "hashtags": [
+            "AH3LMSS"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND"
+            },
+            "smashgg": {
+              "id": "47488"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202612122219081750000",
+              "handle": "nadakaineko",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "2282711"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-DE",
+                "city": "Wilmington"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "Arcana Heart Love Max Six Stars XTEND",
+        "messages": [
+          "AH3X Top 4 Coming up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111150525",
+            "phaseId": "2471697",
+            "phaseGroupId": "3550973"
+          },
+          "match": {
+            "id": "ls",
+            "name": "Losers Semis",
+            "smashggId": "Losers Semi-Final"
+          },
+          "shortIdentifier": "T",
+          "displayName": "T - ls: Batmandanceparty vs sibladeko",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "Batmandanceparty",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "965230",
+                  "handle": "Batmandanceparty",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NJ",
+                    "city": "South Amboy"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "sibladeko",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "5719569",
+                  "handle": "sibladeko",
+                  "prefix": null,
+                  "serviceIds": {}
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111150526",
+      "displayName": "U - lf: LegendaryBlueShirt vs Batmandanceparty (BATMANDANCEPARTY)",
+      "start": "00:37:47.883",
+      "end": "00:43:21.899",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202612122230278600000",
+              "handle": "LegendaryBlueShirt",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "LegendBlueShirt",
+                "smashgg": "216598"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-CA",
+                "city": "San Bruno"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202008220402349950000",
+              "handle": "BATMANDANCEPARTY",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "965230"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "South Amboy"
+              },
+              "alias": "Batmandanceparty"
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "lf",
+          "name": "Losers Finals",
+          "smashggId": "Losers Final"
+        },
+        "game": {
+          "id": "ah3x",
+          "name": "Arcana Heart 3 LMSS Xtend",
+          "shortNames": [],
+          "hashtags": [
+            "AH3LMSS"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND"
+            },
+            "smashgg": {
+              "id": "47488"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202612122230055580000",
+              "handle": "sibladeko",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "5719569"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202612122219081750000",
+              "handle": "nadakaineko",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "2282711"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-DE",
+                "city": "Wilmington"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "Arcana Heart Love Max Six Stars XTEND",
+        "messages": [
+          "AH3X Top 4 Coming up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111150526",
+            "phaseId": "2471697",
+            "phaseGroupId": "3550973"
+          },
+          "match": {
+            "id": "lf",
+            "name": "Losers Finals",
+            "smashggId": "Losers Final"
+          },
+          "shortIdentifier": "U",
+          "displayName": "U - lf: LegendaryBlueShirt vs Batmandanceparty",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "LegendaryBlueShirt",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "216598",
+                  "handle": "LegendaryBlueShirt",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "LegendBlueShirt"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-CA",
+                    "city": "San Bruno"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Batmandanceparty",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "965230",
+                  "handle": "Batmandanceparty",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NJ",
+                    "city": "South Amboy"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111150495",
+      "displayName": "K - gf: nadakaineko vs Batmandanceparty (BATMANDANCEPARTY)",
+      "start": "00:55:43.616",
+      "end": "00:55:43.916",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202612122219081750000",
+              "handle": "nadakaineko",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "2282711"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-DE",
+                "city": "Wilmington"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": []
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202008220402349950000",
+              "handle": "BATMANDANCEPARTY",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "965230"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NJ",
+                "city": "South Amboy"
+              },
+              "alias": "Batmandanceparty"
+            },
+            "score": 1,
+            "inLosers": true,
+            "comment": "",
+            "teams": [
+              {
+                "characters": []
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "gf",
+          "name": "Grand Finals",
+          "smashggId": "Grand Final"
+        },
+        "game": {
+          "id": "ah3x",
+          "name": "Arcana Heart 3 LMSS Xtend",
+          "shortNames": [],
+          "hashtags": [
+            "AH3LMSS"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND"
+            },
+            "smashgg": {
+              "id": "47488"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202612122230055580000",
+              "handle": "sibladeko",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "5719569"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "d202510112211272100000",
+              "handle": "Pokee",
+              "prefix": "FISH",
+              "serviceIds": {
+                "smashgg": "3647877"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "Arcana Heart Love Max Six Stars XTEND",
+        "messages": [
+          "P4AU Top 4 Coming up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111150495",
+            "phaseId": "2471697",
+            "phaseGroupId": "3550973"
+          },
+          "match": {
+            "id": "gf",
+            "name": "Grand Finals",
+            "smashggId": "Grand Final"
+          },
+          "shortIdentifier": "K",
+          "displayName": "K - gf: nadakaineko vs Batmandanceparty",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "nadakaineko",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2282711",
+                  "handle": "nadakaineko",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-DE",
+                    "city": "Wilmington"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Batmandanceparty",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "965230",
+                  "handle": "Batmandanceparty",
+                  "prefix": null,
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NJ",
+                    "city": "South Amboy"
+                  }
+                }
+              ],
+              "inLosers": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1334 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-12-12 16-57-56.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2467296",
+  "eventId": "1763829",
+  "start": "02:06:41.584",
+  "end": "03:33:27.967",
+  "sets": [
+    {
+      "id": "111155416",
+      "displayName": "G - ws: Dang vs Rwbyred",
+      "start": "02:13:39.117",
+      "end": "02:18:31.434",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sokka"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202401140156006570000",
+              "handle": "Rwbyred",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "Rwbyred172",
+                "smashgg": "608553"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York City"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "korra"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ws",
+          "name": "Winners Semis",
+          "smashggId": "Winners Semi-Final"
+        },
+        "game": {
+          "id": "al",
+          "name": "Avatar Legends",
+          "shortNames": [],
+          "hashtags": [
+            "AvatarFighters"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Avatar Legends: The Fighting Game"
+            },
+            "smashgg": {
+              "id": "114292"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202207232041439220000",
+              "handle": "pzooo",
+              "prefix": "AONI",
+              "serviceIds": {
+                "twitter": "pzooo_",
+                "smashgg": "286842"
+              },
+              "pronouns": "he/him"
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "",
+        "messages": [
+          "Avatar Legends top 6 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111155416",
+            "phaseId": "2467296",
+            "phaseGroupId": "3545677"
+          },
+          "match": {
+            "id": "ws",
+            "name": "Winners Semis",
+            "smashggId": "Winners Semi-Final"
+          },
+          "shortIdentifier": "G",
+          "displayName": "G - ws: Dang vs Rwbyred",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "Dang",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "264148",
+                  "handle": "Dang",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "BS_Dang"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Flushing"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Rwbyred",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "608553",
+                  "handle": "Rwbyred",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "Rwbyred172"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York City"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111155417",
+      "displayName": "H - ws: TGWTG | Ben Fish vs Jammy (jampac)",
+      "start": "02:21:20.600",
+      "end": "02:27:42.100",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202403230003458860000",
+              "handle": "Ben Fish",
+              "prefix": "TGWTG",
+              "serviceIds": {
+                "smashgg": "3570534"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sokka"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202109192252442630000",
+              "handle": "jampac",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "2444755"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              },
+              "alias": "Jammy"
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "zuko"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ws",
+          "name": "Winners Semis",
+          "smashggId": "Winners Semi-Final"
+        },
+        "game": {
+          "id": "al",
+          "name": "Avatar Legends",
+          "shortNames": [],
+          "hashtags": [
+            "AvatarFighters"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Avatar Legends: The Fighting Game"
+            },
+            "smashgg": {
+              "id": "114292"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202207232041439220000",
+              "handle": "pzooo",
+              "prefix": "AONI",
+              "serviceIds": {
+                "twitter": "pzooo_",
+                "smashgg": "286842"
+              },
+              "pronouns": "he/him"
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "",
+        "messages": [
+          "Avatar Legends top 6 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111155417",
+            "phaseId": "2467296",
+            "phaseGroupId": "3545677"
+          },
+          "match": {
+            "id": "ws",
+            "name": "Winners Semis",
+            "smashggId": "Winners Semi-Final"
+          },
+          "shortIdentifier": "H",
+          "displayName": "H - ws: Jammy vs TGWTG | Ben Fish",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "Jammy",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2444755",
+                  "handle": "Jammy",
+                  "prefix": null,
+                  "pronouns": "He/Him",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "TGWTG | Ben Fish",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "3570534",
+                  "handle": "Ben Fish",
+                  "prefix": "TGWTG",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111155447",
+      "displayName": "P - lq: NYCMastermike vs Rwbyred",
+      "start": "02:28:42.133",
+      "end": "02:35:38.667",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202203262242552580000",
+              "handle": "NYCMastermike",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "NYCMastermike",
+                "smashgg": "147466"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "aang"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202401140156006570000",
+              "handle": "Rwbyred",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "Rwbyred172",
+                "smashgg": "608553"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York City"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "korra"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lq",
+          "name": "Losers Quarters",
+          "smashggId": "Losers Quarter-Final"
+        },
+        "game": {
+          "id": "al",
+          "name": "Avatar Legends",
+          "shortNames": [],
+          "hashtags": [
+            "AvatarFighters"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Avatar Legends: The Fighting Game"
+            },
+            "smashgg": {
+              "id": "114292"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "",
+        "messages": [
+          "Avatar Legends top 6 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111155447",
+            "phaseId": "2467296",
+            "phaseGroupId": "3545677"
+          },
+          "match": {
+            "id": "lq",
+            "name": "Losers Quarters",
+            "smashggId": "Losers Quarter-Final"
+          },
+          "shortIdentifier": "P",
+          "displayName": "P - lq: Rwbyred vs NYCMastermike",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "Rwbyred",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "608553",
+                  "handle": "Rwbyred",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "Rwbyred172"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York City"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "NYCMastermike",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "147466",
+                  "handle": "NYCMastermike",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "NYCMastermike"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111155448",
+      "displayName": "Q - lq: TGWTG | Ben Fish vs TSA | Zubon",
+      "start": "02:42:13.033",
+      "end": "02:51:51.533",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202403230003458860000",
+              "handle": "Ben Fish",
+              "prefix": "TGWTG",
+              "serviceIds": {
+                "smashgg": "3570534"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sokka"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202612130036169110000",
+              "handle": "Zubon",
+              "prefix": "TSA",
+              "serviceIds": {
+                "smashgg": "3341870"
+              },
+              "location": {
+                "country": "US"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "kyoshi"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lq",
+          "name": "Losers Quarters",
+          "smashggId": "Losers Quarter-Final"
+        },
+        "game": {
+          "id": "al",
+          "name": "Avatar Legends",
+          "shortNames": [],
+          "hashtags": [
+            "AvatarFighters"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Avatar Legends: The Fighting Game"
+            },
+            "smashgg": {
+              "id": "114292"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "",
+        "messages": [
+          "Avatar Legends top 6 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111155448",
+            "phaseId": "2467296",
+            "phaseGroupId": "3545677"
+          },
+          "match": {
+            "id": "lq",
+            "name": "Losers Quarters",
+            "smashggId": "Losers Quarter-Final"
+          },
+          "shortIdentifier": "Q",
+          "displayName": "Q - lq: TGWTG | Ben Fish vs TSA | Zubon",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "TGWTG | Ben Fish",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "3570534",
+                  "handle": "Ben Fish",
+                  "prefix": "TGWTG",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "TSA | Zubon",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "3341870",
+                  "handle": "Zubon",
+                  "prefix": "TSA",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111155418",
+      "displayName": "I - wf: Dang vs Jammy (jampac)",
+      "start": "02:52:50.133",
+      "end": "03:02:21.533",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sokka"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202109192252442630000",
+              "handle": "jampac",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "2444755"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              },
+              "alias": "Jammy"
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "zuko"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "wf",
+          "name": "Winners Finals",
+          "smashggId": "Winners Final"
+        },
+        "game": {
+          "id": "al",
+          "name": "Avatar Legends",
+          "shortNames": [],
+          "hashtags": [
+            "AvatarFighters"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Avatar Legends: The Fighting Game"
+            },
+            "smashgg": {
+              "id": "114292"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "",
+        "messages": [
+          "Avatar Legends top 6 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111155418",
+            "phaseId": "2467296",
+            "phaseGroupId": "3545677"
+          },
+          "match": {
+            "id": "wf",
+            "name": "Winners Finals",
+            "smashggId": "Winners Final"
+          },
+          "shortIdentifier": "I",
+          "displayName": "I - wf: Dang vs Jammy",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "Dang",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "264148",
+                  "handle": "Dang",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "BS_Dang"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Flushing"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Jammy",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "2444755",
+                  "handle": "Jammy",
+                  "prefix": null,
+                  "pronouns": "He/Him",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111155449",
+      "displayName": "R - ls: TGWTG | Ben Fish vs NYCMastermike",
+      "start": "03:02:49.800",
+      "end": "03:10:42.400",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202403230003458860000",
+              "handle": "Ben Fish",
+              "prefix": "TGWTG",
+              "serviceIds": {
+                "smashgg": "3570534"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sokka"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202203262242552580000",
+              "handle": "NYCMastermike",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "NYCMastermike",
+                "smashgg": "147466"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "aang"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "ls",
+          "name": "Losers Semis",
+          "smashggId": "Losers Semi-Final"
+        },
+        "game": {
+          "id": "al",
+          "name": "Avatar Legends",
+          "shortNames": [],
+          "hashtags": [
+            "AvatarFighters"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Avatar Legends: The Fighting Game"
+            },
+            "smashgg": {
+              "id": "114292"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "",
+        "messages": [
+          "Avatar Legends top 6 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111155449",
+            "phaseId": "2467296",
+            "phaseGroupId": "3545677"
+          },
+          "match": {
+            "id": "ls",
+            "name": "Losers Semis",
+            "smashggId": "Losers Semi-Final"
+          },
+          "shortIdentifier": "R",
+          "displayName": "R - ls: NYCMastermike vs TGWTG | Ben Fish",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "NYCMastermike",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "147466",
+                  "handle": "NYCMastermike",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "NYCMastermike"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "TGWTG | Ben Fish",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "3570534",
+                  "handle": "Ben Fish",
+                  "prefix": "TGWTG",
+                  "serviceIds": {},
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111155450",
+      "displayName": "S - lf: Dang vs NYCMastermike",
+      "start": "03:10:42",
+      "end": "03:23:00",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "sokka"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202203262242552580000",
+              "handle": "NYCMastermike",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "NYCMastermike",
+                "smashgg": "147466"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "aang"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "lf",
+          "name": "Losers Finals",
+          "smashggId": "Losers Final"
+        },
+        "game": {
+          "id": "al",
+          "name": "Avatar Legends",
+          "shortNames": [],
+          "hashtags": [
+            "AvatarFighters"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Avatar Legends: The Fighting Game"
+            },
+            "smashgg": {
+              "id": "114292"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202008220402350130001",
+              "handle": "Dang",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "264148",
+                "twitter": "BS_Dang"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Flushing"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "",
+        "messages": [
+          "Avatar Legends top 6 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111155450",
+            "phaseId": "2467296",
+            "phaseGroupId": "3545677"
+          },
+          "match": {
+            "id": "lf",
+            "name": "Losers Finals",
+            "smashggId": "Losers Final"
+          },
+          "shortIdentifier": "S",
+          "displayName": "S - lf: ??? vs ???",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "",
+              "participants": [],
+              "inLosers": false
+            },
+            {
+              "name": "",
+              "participants": [],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111155419",
+      "displayName": "J - gf: Jammy (jampac) vs NYCMastermike",
+      "start": "03:23:19",
+      "end": "03:31:19.367",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202109192252442630000",
+              "handle": "jampac",
+              "prefix": null,
+              "serviceIds": {
+                "smashgg": "2444755"
+              },
+              "pronouns": "He/Him",
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              },
+              "alias": "Jammy"
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "zuko"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202203262242552580000",
+              "handle": "NYCMastermike",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "NYCMastermike",
+                "smashgg": "147466"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 0,
+            "inLosers": true,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "aang"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "match": {
+          "id": "gf",
+          "name": "Grand Finals",
+          "smashggId": "Grand Final"
+        },
+        "game": {
+          "id": "al",
+          "name": "Avatar Legends",
+          "shortNames": [],
+          "hashtags": [
+            "AvatarFighters"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Avatar Legends: The Fighting Game"
+            },
+            "smashgg": {
+              "id": "114292"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202612130036169110000",
+              "handle": "Zubon",
+              "prefix": "TSA",
+              "serviceIds": {
+                "smashgg": "3341870"
+              },
+              "location": {
+                "country": "US"
+              }
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "",
+        "messages": [
+          "Avatar Legends top 6 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111155419",
+            "phaseId": "2467296",
+            "phaseGroupId": "3545677"
+          },
+          "match": {
+            "id": "gf",
+            "name": "Grand Finals",
+            "smashggId": "Grand Final"
+          },
+          "shortIdentifier": "J",
+          "displayName": "J - gf: ??? vs ???",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "",
+              "participants": [],
+              "inLosers": false
+            },
+            {
+              "name": "",
+              "participants": [],
+              "inLosers": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

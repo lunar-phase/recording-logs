@@ -1,0 +1,675 @@
+{
+  "format": "1",
+  "version": "0.10.0",
+  "file": "..\\2026-12-12 17-28-35.mkv",
+  "bracketService": "smashgg",
+  "phaseId": "2467294",
+  "eventId": "1763827",
+  "start": "04:06:24.299",
+  "end": "04:46:48.382",
+  "sets": [
+    {
+      "id": "111170707",
+      "displayName": "N - ls: SOZ | tofuboi vs Aroo",
+      "start": "04:06:24.299",
+      "end": "04:11:52.782",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202603142046477230000",
+              "handle": "tofuboi",
+              "prefix": "SOZ",
+              "serviceIds": {
+                "twitter": "burnt_tofuboi",
+                "smashgg": "1856472"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Valley Cottage"
+              }
+            },
+            "score": 1,
+            "inLosers": false,
+            "comment": ""
+          },
+          {
+            "person": {
+              "id": "d202008220402349920001",
+              "handle": "Aroo",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "aroolee",
+                "smashgg": "372499"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "ls",
+          "name": "Losers Semis",
+          "smashggId": "Losers Semi-Final"
+        },
+        "game": {
+          "id": "usf4",
+          "name": "Ultra Street Fighter IV",
+          "shortNames": [
+            "USF4"
+          ],
+          "hashtags": [
+            "USFIV"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Ultra Street Fighter IV"
+            },
+            "smashgg": {
+              "id": "16"
+            },
+            "challonge": {
+              "id": "1234"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "Ultra Street Fighter 4",
+        "messages": [
+          "USF4 Top 4 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111170707",
+            "phaseId": "2467294",
+            "phaseGroupId": "3545675"
+          },
+          "match": {
+            "id": "ls",
+            "name": "Losers Semis",
+            "smashggId": "Losers Semi-Final"
+          },
+          "shortIdentifier": "N",
+          "displayName": "N - ls: SOZ | tofuboi vs Aroo",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "SOZ | tofuboi",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "1856472",
+                  "handle": "tofuboi",
+                  "prefix": "SOZ",
+                  "serviceIds": {
+                    "twitter": "burnt_tofuboi"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Valley Cottage"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Aroo",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "372499",
+                  "handle": "Aroo",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "aroolee"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111170692",
+      "displayName": "G - wf: NYCMastermike vs Wetkunai",
+      "start": "04:14:27.416",
+      "end": "04:26:19.432",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202203262242552580000",
+              "handle": "NYCMastermike",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "NYCMastermike",
+                "smashgg": "147466"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "rose"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202307200204254200000",
+              "handle": "Wetkunai",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "WetKunai",
+                "smashgg": "666020"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            },
+            "score": 2,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "wf",
+          "name": "Winners Finals",
+          "smashggId": "Winners Final"
+        },
+        "game": {
+          "id": "usf4",
+          "name": "Ultra Street Fighter IV",
+          "shortNames": [
+            "USF4"
+          ],
+          "hashtags": [
+            "USFIV"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Ultra Street Fighter IV"
+            },
+            "smashgg": {
+              "id": "16"
+            },
+            "challonge": {
+              "id": "1234"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "",
+              "handle": "",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "Ultra Street Fighter 4",
+        "messages": [
+          "USF4 Top 4 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111170692",
+            "phaseId": "2467294",
+            "phaseGroupId": "3545675"
+          },
+          "match": {
+            "id": "wf",
+            "name": "Winners Finals",
+            "smashggId": "Winners Final"
+          },
+          "shortIdentifier": "G",
+          "displayName": "G - wf: NYCMastermike vs Wetkunai",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "NYCMastermike",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "147466",
+                  "handle": "NYCMastermike",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "NYCMastermike"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Wetkunai",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "666020",
+                  "handle": "Wetkunai",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "WetKunai"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111170708",
+      "displayName": "O - lf: NYCMastermike vs Aroo",
+      "start": "04:27:49.649",
+      "end": "04:35:07.249",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202203262242552580000",
+              "handle": "NYCMastermike",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "NYCMastermike",
+                "smashgg": "147466"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "rose"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202008220402349920001",
+              "handle": "Aroo",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "aroolee",
+                "smashgg": "372499"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 0,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "lf",
+          "name": "Losers Finals",
+          "smashggId": "Losers Final"
+        },
+        "game": {
+          "id": "usf4",
+          "name": "Ultra Street Fighter IV",
+          "shortNames": [
+            "USF4"
+          ],
+          "hashtags": [
+            "USFIV"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Ultra Street Fighter IV"
+            },
+            "smashgg": {
+              "id": "16"
+            },
+            "challonge": {
+              "id": "1234"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202612130257229150000",
+              "handle": "TifaBathSalts",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "d202307200204254200000",
+              "handle": "Wetkunai",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "WetKunai",
+                "smashgg": "666020"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "Ultra Street Fighter 4",
+        "messages": [
+          "USF4 Top 4 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111170708",
+            "phaseId": "2467294",
+            "phaseGroupId": "3545675"
+          },
+          "match": {
+            "id": "lf",
+            "name": "Losers Finals",
+            "smashggId": "Losers Final"
+          },
+          "shortIdentifier": "O",
+          "displayName": "O - lf: NYCMastermike vs Aroo",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "NYCMastermike",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "147466",
+                  "handle": "NYCMastermike",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "NYCMastermike"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "Aroo",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "372499",
+                  "handle": "Aroo",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "aroolee"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "111170693",
+      "displayName": "H - gf: NYCMastermike vs Wetkunai",
+      "start": "04:36:54.582",
+      "end": "04:46:48.382",
+      "state": {
+        "players": [
+          {
+            "person": {
+              "id": "d202203262242552580000",
+              "handle": "NYCMastermike",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "NYCMastermike",
+                "smashgg": "147466"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            },
+            "score": 2,
+            "inLosers": true,
+            "comment": "",
+            "teams": [
+              {
+                "characters": [
+                  {
+                    "id": "rose"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "person": {
+              "id": "d202307200204254200000",
+              "handle": "Wetkunai",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "WetKunai",
+                "smashgg": "666020"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "Brooklyn"
+              }
+            },
+            "score": 3,
+            "inLosers": false,
+            "comment": ""
+          }
+        ],
+        "match": {
+          "id": "gf",
+          "name": "Grand Finals",
+          "smashggId": "Grand Final"
+        },
+        "game": {
+          "id": "usf4",
+          "name": "Ultra Street Fighter IV",
+          "shortNames": [
+            "USF4"
+          ],
+          "hashtags": [
+            "USFIV"
+          ],
+          "serviceInfo": {
+            "twitch": {
+              "id": "Ultra Street Fighter IV"
+            },
+            "smashgg": {
+              "id": "16"
+            },
+            "challonge": {
+              "id": "1234"
+            }
+          }
+        },
+        "commentators": [
+          {
+            "person": {
+              "id": "d202612130257229150000",
+              "handle": "TifaBathSalts",
+              "prefix": null,
+              "serviceIds": {}
+            }
+          },
+          {
+            "person": {
+              "id": "d202008220402349920001",
+              "handle": "Aroo",
+              "prefix": null,
+              "serviceIds": {
+                "twitter": "aroolee",
+                "smashgg": "372499"
+              },
+              "location": {
+                "country": "US",
+                "state": "US-NY",
+                "city": "New York"
+              }
+            }
+          }
+        ],
+        "tournament": "Lunatic Perilune #62",
+        "event": "Ultra Street Fighter 4",
+        "messages": [
+          "USF4 Top 4 Up Next!"
+        ],
+        "set": {
+          "serviceInfo": {
+            "serviceName": "smashgg",
+            "id": "111170693",
+            "phaseId": "2467294",
+            "phaseGroupId": "3545675"
+          },
+          "match": {
+            "id": "gf",
+            "name": "Grand Finals",
+            "smashggId": "Grand Final"
+          },
+          "shortIdentifier": "H",
+          "displayName": "H - gf: Wetkunai vs NYCMastermike",
+          "completedAt": null,
+          "entrants": [
+            {
+              "name": "Wetkunai",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "666020",
+                  "handle": "Wetkunai",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "WetKunai"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "Brooklyn"
+                  }
+                }
+              ],
+              "inLosers": false
+            },
+            {
+              "name": "NYCMastermike",
+              "participants": [
+                {
+                  "serviceName": "smashgg",
+                  "serviceId": "147466",
+                  "handle": "NYCMastermike",
+                  "prefix": null,
+                  "serviceIds": {
+                    "twitter": "NYCMastermike"
+                  },
+                  "location": {
+                    "country": "US",
+                    "state": "US-NY",
+                    "city": "New York"
+                  }
+                }
+              ],
+              "inLosers": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
