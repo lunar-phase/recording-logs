@@ -1,4 +1,5 @@
 {
+  "uploadId": "VxRt-vhANG0",
   "format": "1",
   "version": "0.10.0",
   "file": "..\\2026-11-14 17-32-37.mkv",
@@ -7,7 +8,7 @@
   "eventId": "1743780",
   "phaseName": "Top 8",
   "start": "01:49:43.866",
-  "end": "02:44:28.533",
+  "end": "02:44:26",
   "thumbnailTimestamp": "02:13:48.116",
   "sets": [
     {
@@ -184,180 +185,6 @@
                     "country": "US",
                     "state": "US-NY",
                     "city": "Brooklyn"
-                  }
-                }
-              ],
-              "inLosers": false
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "110174925",
-      "displayName": "P - lq: Highwind vs GLHF | Dingo",
-      "start": "01:58:49.583",
-      "end": "02:07:09.316",
-      "state": {
-        "players": [
-          {
-            "person": {
-              "id": "d202106132024532480000",
-              "handle": "Highwind",
-              "prefix": null,
-              "serviceIds": {
-                "smashgg": "1688401"
-              },
-              "location": {
-                "country": "US",
-                "state": "US-NY",
-                "city": "Brooklyn"
-              }
-            },
-            "score": 0,
-            "inLosers": false,
-            "comment": "",
-            "teams": [
-              {
-                "characters": [
-                  {
-                    "id": "i-no"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "person": {
-              "id": "d202611150030501880000",
-              "handle": "Dingo",
-              "prefix": "GLHF",
-              "serviceIds": {
-                "smashgg": "145535"
-              },
-              "location": {
-                "country": "US",
-                "state": "US-FL",
-                "city": "Jacksonville"
-              }
-            },
-            "score": 0,
-            "inLosers": false,
-            "comment": ""
-          }
-        ],
-        "match": {
-          "id": "lq",
-          "name": "Losers Quarters",
-          "smashggId": "Losers Quarter-Final"
-        },
-        "game": {
-          "id": "ggxrd",
-          "name": "Guilty Gear Xrd",
-          "shortNames": [
-            "Xrd"
-          ],
-          "hashtags": [
-            "GGXRD"
-          ],
-          "additionalTags": [
-            "Guilty Gear"
-          ],
-          "serviceInfo": {
-            "twitch": {
-              "id": "Guilty Gear Xrd: Rev 2"
-            },
-            "smashgg": {
-              "id": "36"
-            },
-            "challonge": {
-              "id": "121822"
-            }
-          }
-        },
-        "commentators": [
-          {
-            "person": {
-              "id": "d202411092354377400000",
-              "handle": "LOTU5",
-              "prefix": "AONI",
-              "serviceIds": {
-                "smashgg": "559033"
-              },
-              "pronouns": "He/They",
-              "alias": "LO7U5",
-              "location": {
-                "country": "US",
-                "state": "US-NJ",
-                "city": "Jersey City"
-              }
-            }
-          },
-          {
-            "person": {
-              "id": "d202207232041439220000",
-              "handle": "pzooo",
-              "prefix": "AONI",
-              "serviceIds": {
-                "twitter": "pzooo_",
-                "smashgg": "286842"
-              },
-              "pronouns": "he/him"
-            }
-          }
-        ],
-        "tournament": "Lunatic Perilune #61",
-        "event": "",
-        "messages": [
-          "GGXrd Rev2 Next!"
-        ],
-        "set": {
-          "serviceInfo": {
-            "serviceName": "smashgg",
-            "id": "110174925",
-            "phaseId": "2441710",
-            "phaseGroupId": "3513106"
-          },
-          "match": {
-            "id": "lq",
-            "name": "Losers Quarters",
-            "smashggId": "Losers Quarter-Final"
-          },
-          "shortIdentifier": "P",
-          "displayName": "P - lq: Highwind vs GLHF | Dingo",
-          "completedAt": null,
-          "entrants": [
-            {
-              "name": "Highwind",
-              "participants": [
-                {
-                  "serviceName": "smashgg",
-                  "serviceId": "1688401",
-                  "handle": "Highwind",
-                  "prefix": null,
-                  "serviceIds": {},
-                  "location": {
-                    "country": "US",
-                    "state": "US-NY",
-                    "city": "Brooklyn"
-                  }
-                }
-              ],
-              "inLosers": false
-            },
-            {
-              "name": "GLHF | Dingo",
-              "participants": [
-                {
-                  "serviceName": "smashgg",
-                  "serviceId": "145535",
-                  "handle": "Dingo",
-                  "prefix": "GLHF",
-                  "serviceIds": {},
-                  "location": {
-                    "country": "US",
-                    "state": "US-FL",
-                    "city": "Jacksonville"
                   }
                 }
               ],
@@ -605,7 +432,7 @@
               {
                 "characters": [
                   {
-                    "id": "slayer"
+                    "id": "chipp"
                   }
                 ]
               }
@@ -915,188 +742,6 @@
       }
     },
     {
-      "id": "110174927",
-      "displayName": "R - wf: AONI | LO7U5 (LOTU5) vs AONI | pzooo",
-      "start": "02:13:48.533",
-      "end": "02:19:08.800",
-      "state": {
-        "players": [
-          {
-            "person": {
-              "id": "d202411092354377400000",
-              "handle": "LOTU5",
-              "prefix": "AONI",
-              "serviceIds": {
-                "smashgg": "559033"
-              },
-              "pronouns": "He/They",
-              "alias": "LO7U5",
-              "location": {
-                "country": "US",
-                "state": "US-NY",
-                "city": "Astoria"
-              }
-            },
-            "score": 2,
-            "inLosers": false,
-            "comment": "",
-            "teams": [
-              {
-                "characters": [
-                  {
-                    "id": "leo"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "person": {
-              "id": "d202207232041439220000",
-              "handle": "pzooo",
-              "prefix": "AONI",
-              "serviceIds": {
-                "twitter": "pzooo_",
-                "smashgg": "286842"
-              },
-              "pronouns": "he/him"
-            },
-            "score": 0,
-            "inLosers": false,
-            "comment": "",
-            "teams": [
-              {
-                "characters": [
-                  {
-                    "id": "venom"
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "match": {
-          "id": "wf",
-          "name": "Winners Finals",
-          "smashggId": "Winners Final"
-        },
-        "game": {
-          "id": "ggxrd",
-          "name": "Guilty Gear Xrd",
-          "shortNames": [
-            "Xrd"
-          ],
-          "hashtags": [
-            "GGXRD"
-          ],
-          "additionalTags": [
-            "Guilty Gear"
-          ],
-          "serviceInfo": {
-            "twitch": {
-              "id": "Guilty Gear Xrd: Rev 2"
-            },
-            "smashgg": {
-              "id": "36"
-            },
-            "challonge": {
-              "id": "121822"
-            }
-          }
-        },
-        "commentators": [
-          {
-            "person": {
-              "id": "d202411092354377400000",
-              "handle": "LOTU5",
-              "prefix": "AONI",
-              "serviceIds": {
-                "smashgg": "559033"
-              },
-              "pronouns": "He/They",
-              "alias": "LO7U5",
-              "location": {
-                "country": "US",
-                "state": "US-NY",
-                "city": "Astoria"
-              }
-            }
-          },
-          {
-            "person": {
-              "id": "d202207232041439220000",
-              "handle": "pzooo",
-              "prefix": "AONI",
-              "serviceIds": {
-                "twitter": "pzooo_",
-                "smashgg": "286842"
-              },
-              "pronouns": "he/him"
-            }
-          }
-        ],
-        "tournament": "Lunatic Perilune #61",
-        "event": "",
-        "messages": [
-          "GGXrd Rev2 Next!"
-        ],
-        "set": {
-          "serviceInfo": {
-            "serviceName": "smashgg",
-            "id": "110174927",
-            "phaseId": "2441710",
-            "phaseGroupId": "3513106"
-          },
-          "match": {
-            "id": "ls",
-            "name": "Losers Semis",
-            "smashggId": "Losers Semi-Final"
-          },
-          "shortIdentifier": "R",
-          "displayName": "R - ls: Highwind vs AONI | moku",
-          "completedAt": 1794703477,
-          "entrants": [
-            {
-              "name": "Highwind",
-              "participants": [
-                {
-                  "serviceName": "smashgg",
-                  "serviceId": "1688401",
-                  "handle": "Highwind",
-                  "prefix": null,
-                  "serviceIds": {},
-                  "location": {
-                    "country": "US",
-                    "state": "US-NY",
-                    "city": "Brooklyn"
-                  }
-                }
-              ],
-              "inLosers": false
-            },
-            {
-              "name": "AONI | moku",
-              "participants": [
-                {
-                  "serviceName": "smashgg",
-                  "serviceId": "63607",
-                  "handle": "moku",
-                  "prefix": "AONI",
-                  "serviceIds": {},
-                  "location": {
-                    "country": "US",
-                    "state": "US-NJ",
-                    "city": "Somerset"
-                  }
-                }
-              ],
-              "inLosers": false
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "110174928",
       "displayName": "S - lf: AONI | pzooo vs AONI | moku",
       "start": "02:21:18.000",
@@ -1148,7 +793,14 @@
               {
                 "characters": [
                   {
-                    "id": "slayer"
+                    "id": "kum"
+                  }
+                ]
+              },
+              {
+                "characters": [
+                  {
+                    "id": "may"
                   }
                 ]
               }
